@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Toka Alarki | Portfolio</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" type="image/png" href="assets/images/fav.png" />
+</head>
+
+<body>
+  <header class="site-header">
+    <nav class="navbar">
+      <h2 class="logo">Toka Alarki</h2>
+
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#activities">Activities</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <button id="themeToggle" class="theme-btn">🌙</button>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <img src="assets/images/Image (1).jpg" alt="Toka Alarki Profile Photo" class="profile-img" />
+
+    <h1>Toka Alarki</h1>
+    <p class="subtitle">Software Engineering Student @ KFUPM</p>
+    <p id="greeting" class="greeting"></p>
+  </section>
+
+  <main>
+    <section id="about" class="section">
+      <h2>About Me</h2>
+      <p>
+        I am a junior Software Engineering student interested in building responsive user interfaces
+        with a strong foundation in programming and problem-solving. I strive to design and develop
+        high-quality, user-centric software products.
+      </p>
+    </section>
+
+    <section id="education" class="section">
+      <h2>Education</h2>
+      <div class="card">
+        <h3>B.S. in Software Engineering</h3>
+        <p>King Fahd University of Petroleum and Minerals</p>
+        <p>2022 – 2027 | GPA: 3.6/4</p>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <h2>Projects</h2>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Pentomino Puzzle Game</h3>
+          <p>Developed a Pentomino puzzle game using JavaFX.</p>
+        </div>
+
+        <div class="card">
+          <h3>Saudi Local Brands Platform</h3>
+          <p>
+            Developed a full-stack web application that aggregates Saudi local brands into one platform
+            as part of a team project.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="activities" class="section">
+      <h2>Experience & Activities</h2>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Leader of Event Committee @ Society Of Undergraduate Research Club</h3>
+          <p>Led and coordinated event planning, execution, and team logistics.</p>
+        </div>
+
+        <div class="card">
+          <h3>Marketing & Promotion Member @ Media Club</h3>
+          <p>Contributed to marketing campaigns and helped organize club activities and events.</p>
+        </div>
+
+        <div class="card">
+          <h3>Volunteer – Orientation Week</h3>
+          <p>Guided and assisted new students during university orientation week.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <h2>Skills</h2>
+
+      <div class="grid">
+        <div class="card">
+          <h3>Programming</h3>
+          <p>Python, Java</p>
+        </div>
+
+        <div class="card">
+          <h3>Web Technologies</h3>
+          <p>HTML, CSS, JavaScript</p>
+        </div>
+
+        <div class="card">
+          <h3>Soft Skills</h3>
+          <p>Communication, Teamwork, Leadership, Problem Solving</p>
+        </div>
+
+        <div class="card">
+          <h3>Languages</h3>
+          <p>Arabic Native, English Fluent</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <h2>Contact Me</h2>
+      <p class="contact-text">Feel free to reach out through any of the links below.</p>
+
+      <div class="contact-icons">
+        <a href="tel:+966531541393" class="contact-card">
+          📞
+          <span>Phone</span>
+        </a>
+
+        <a href="mailto:alarkyu@gmail.com" class="contact-card">
+          ✉️
+          <span>Email</span>
+        </a>
+
+        <a href="https://www.linkedin.com/in/toka-alarki-14b8952aa" target="_blank" class="contact-card">
+          💼
+          <span>LinkedIn</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Toka Alarki</p>
+  </footer>
+
+  <button id="backToTopBtn" class="back-to-top">↑</button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
